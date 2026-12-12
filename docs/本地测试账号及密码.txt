@@ -1,0 +1,5 @@
+仅限本地演示环境使用，禁止用于生产环境（生产口令另行设置，不得写入文档）
+
+管理员：admin / Demo#Admin2026
+专家：demoKC1～demoKC7、demoZH1～demoZH7、demoJC1～demoJC7
+专家口令规则：Demo#<组前缀><序号>，如 demoKC1 → Demo#KC1
